@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Arrow Function</title>
+</head>
+<body>
+    <h1>JavaScript Arrow Function</h1>
+    <p id="result1"></p>
+     <p id="result2"></p>
+      <p id="result3"></p>
+       <p id="result4"></p>
+
+    <script>
+        const add= (a,b) => a+b;
+
+        document.getElementById("result1").innerHTML = add(4,6);
+
+        const sub= (a,b) => a-b;
+
+        document.getElementById("result2").innerHTML = sub(7,6);
+
+        const mul= (a,b) => a*b;
+
+        document.getElementById("result3").innerHTML = mul(4,6);
+
+        const div= (a,b) => a/b;
+
+        document.getElementById("result4").innerHTML = div(4,4);
+    </script>
+</body>
+</html>
